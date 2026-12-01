@@ -90,6 +90,7 @@ def main():
         if n != 1:
             print("render: builder contents box not found; layout changed?", file=sys.stderr)
             return 1
+        doc = doc.replace("</head>", "<style>td:first-child { white-space: nowrap; }</style>\n</head>", 1)  # keep 'HB 262' on one line
         doc = stamp(doc, view)
         open(os.path.join(SITE, "index.html"), "w").write(doc)
         open(os.path.join(SITE, ".nojekyll"), "w").write("")
