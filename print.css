@@ -1,0 +1,16 @@
+@page { size: letter; margin: 0.5in 0.55in; }
+@media print {
+  html, body, .fh-page { background: #ffffff !important; color: inherit !important; }
+  * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .toc, .fh-toc, nav[aria-label] { display: none !important; }
+  table { display: table !important; overflow: visible !important; }
+  tr, li { break-inside: avoid; page-break-inside: avoid; }
+  thead { display: table-header-group; }
+  td:first-child, th:first-child { white-space: nowrap; }
+  h2 { break-after: avoid; page-break-after: avoid; }
+  a { color: inherit !important; }
+  .fh-hero { padding: 24px 0 28px !important; }
+}
+@media print { [id="2025-session-did-not-become-law"], [id="2025-session-became-law"] { break-before: page; page-break-before: always; } }
+@media print { .fh-footer { break-before: avoid; page-break-before: avoid; margin-top: 8px !important; padding-top: 8px !important; } .fh-document-body { padding-bottom: 0 !important; margin-bottom: 0 !important; } .fh-document-body li { margin: 0.25em 0 !important; } }
+@media screen { td:first-child { white-space: nowrap; } }

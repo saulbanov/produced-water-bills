@@ -1,0 +1,174 @@
+# Curated inputs. Edit here to change wording or exclude a bill.
+# descriptions_2027: one sentence per bill, keyed by the number as it prints ("HB 262").
+#   A matching bill without an entry shows its caption (flagged auto in the view).
+# exclude_90R: matched bills that are not on the subject; select.py drops them.
+# not_law_2025 / became_law_2025: final history, used only from this file.
+opening: Bills prefiled for the 2027 session, and the 2025 bills that did not become law.
+exclude_90R:
+- HB 1121
+- SB 32
+- SB 461
+- HB 302
+- HB 1181
+- HB 266
+- HB 220
+descriptions_2027:
+  HB 262: Changes notice and fee rules for commercial surface disposal facilities for oil and gas waste, and requires a performance bond or other financial security from the operator.
+  HB 484: Sets rules for producing and owning brine. Its definition of brine excludes fluid oil and gas waste.
+  HB 502: Orders a Railroad Commission study of converting abandoned or inactive oil and gas wells in Bexar County to geothermal production.
+  HB 691: Adds the oil and gas regulation and cleanup fund and a new Texas STRONG defense fund to the constitutional transfers of general revenue.
+  HB 793: Lets the Railroad Commission require water pollution abatement plans for certain pipelines.
+  HJR 46: Constitutional amendment creating the Texas STRONG defense fund. Its transfer provision also names the oil and gas regulation and cleanup fund.
+  SB 264: Sets the rights of certain parties when tests are run on inactive wells under Railroad Commission jurisdiction.
+  SB 338: A data-center bill. It counts water derived from fluid oil and gas waste as a saline water cooling supply.
+refiles_intro: 'Many of these bills are refiles. For example:'
+refiles:
+- HB 484 refiles SB 1763 (Bryan Hughes, 2025) on brine ownership.
+- HB 262 refiles HB 4891 (Eddie Morales, 2025) on commercial disposal facilities.
+- SB 264 refiles HB 4612 (Ron Reynolds, 2025) and HB 2255 (Vikki Goodwin, 2025) on testing inactive wells.
+- HB 793 repeats most of the text of HB 4025 (Erin Zwiener, 2025) on pipeline water pollution abatement plans.
+- 'HB 691 and HJR 46 carry forward the 2025 Texas STRONG fund bills: HB 188 and HJR 47 in the House, and SB 1001 and SJR 48 in the Senate.'
+not_law_2025:
+- number: HB 188
+  author: Brooks Landgraf
+  description: Would split constitutional transfers of general revenue among the rainy day fund, the state highway fund, the oil and gas regulation and cleanup account, the emissions reduction fund and a new Texas STRONG defense fund.
+  stopped: Reported from House Appropriations; never passed the House
+- number: HB 1808
+  author: Brooks Landgraf
+  description: Would rewrite Railroad Commission rules for managing produced water from oil and gas operations.
+  stopped: Never heard in House Energy Resources
+- number: HB 2255
+  author: Vikki Goodwin
+  description: Would set a surface owner's rights when tests are run on certain inactive wells.
+  stopped: Never heard in House Energy Resources
+- number: HB 2256
+  author: Vikki Goodwin
+  description: Would change financial security requirements for oil and gas well operators and the contents of the oil and gas regulation and cleanup fund.
+  stopped: Never heard in House Energy Resources
+- number: HB 2584
+  author: Brooks Landgraf
+  description: Would let TCEQ permit land application of water produced from mining and oil and gas extraction. Companion to SB 1145, which became law.
+  stopped: Reported from House Energy Resources; never passed the House
+- number: HB 2766
+  author: Charlie Geren
+  description: Would change plugging requirements for certain inactive wells.
+  stopped: Left pending in House Energy Resources
+- number: HB 3091
+  author: Vikki Goodwin
+  description: Would require disposal well operators to report daily the volume of produced water injected and the surface injection pressure, and authorizes a fee.
+  stopped: Never heard in House Energy Resources
+- number: HB 3156
+  author: Drew Darby
+  description: Duplicate of HB 49 on fluid oil and gas waste and its products. HB 49 became law instead.
+  stopped: Never heard in House Energy Resources
+- number: HB 3158
+  author: Drew Darby
+  description: Would set application fees for permits to dispose of oil and gas waste. Companion to SB 2122, which became law.
+  stopped: Reported from House Energy Resources; never passed the House
+- number: HB 3707
+  author: Tom Craddick
+  description: Would create criminal offenses for unlawful sale, storage, transport and disposal of oil and gas waste, including using a disposal well without a permit. Companion to SB 1806, which became law.
+  stopped: Reported from House Energy Resources; never passed the House
+- number: HB 3911
+  author: Drew Darby
+  description: Would change the plugging or replugging of certain inactive wells. Companion to SB 1146, which became law.
+  stopped: Reported from House Energy Resources; never passed the House
+- number: HB 4021
+  author: Paul Dyson
+  description: Would let the Railroad Commission declare an oil or gas emergency, including an uncontrolled release of produced water, and limit liability for people who help. Companion to SB 1759, which became law.
+  stopped: Reported from House Energy Resources; never passed the House
+- number: HB 4025
+  author: Erin Zwiener
+  description: Would let the Railroad Commission require water pollution abatement plans for certain pipelines.
+  stopped: Never heard in House Natural Resources
+- number: HB 4572
+  author: Penny Morales Shaw
+  description: Would require Railroad Commission rules on reserve pits and mud circulation pits used for oil and gas waste.
+  stopped: Heard in House Energy Resources; left pending
+- number: HB 4612
+  author: Ron Reynolds
+  description: Would set the rights of certain parties when tests are run on inactive wells.
+  stopped: Never heard in House Energy Resources
+- number: HB 4891
+  author: Eddie Morales
+  description: Would change regulation of commercial facilities that dispose of oil and gas waste, with a fee and financial security requirements.
+  stopped: Reported from House Energy Resources; never passed the House
+- number: HB 5003
+  author: Ron Reynolds
+  description: Would change notice and hearing requirements for permit applications for commercial oil and gas waste disposal facilities.
+  stopped: Never heard in House Energy Resources
+- number: HB 5123
+  author: Drew Darby
+  description: Same text as SB 2449, on financial assurance for produced water recycling pits and related facilities.
+  stopped: Never heard in House Energy Resources
+- number: HB 5410
+  author: Jay Dean
+  description: Would change ownership of fluid oil and gas waste transferred for treatment and beneficial use, and tort responsibility for that treatment.
+  stopped: Never heard in House Judiciary and Civil Jurisprudence
+- number: HB 5568
+  author: Drew Darby
+  description: Would let the Railroad Commission designate a person as operator of an orphaned oil or gas well. Companion to SB 1762, which became law.
+  stopped: Reported from House State Affairs; never passed the House
+- number: HB 5617
+  author: Eddie Morales
+  description: Would let the Texas Energy Fund support dispatchable power plants that run on treated fluid oil and gas waste.
+  stopped: Never heard in House State Affairs
+- number: HJR 47
+  author: Brooks Landgraf
+  description: Constitutional amendment creating the Texas STRONG defense fund. Its transfer provision lists the oil and gas regulation and cleanup account.
+  stopped: Passed the House; never acted on in Senate Finance
+- number: SB 1001
+  author: César Blanco
+  description: Senate companion to HB 188.
+  stopped: Never heard in Senate Finance
+- number: SB 1399
+  author: Charles Perry
+  description: Same form as HB 49 on the treatment and beneficial use of fluid oil and gas waste. HB 49 became law instead.
+  stopped: Never heard in Senate Natural Resources
+- number: SB 1763
+  author: Bryan Hughes
+  description: Would give ownership of brine minerals such as lithium and bromine to the mineral owner, and define brine apart from fluid oil and gas waste.
+  stopped: Heard in Senate Natural Resources; left pending
+- number: SB 2449
+  author: Kevin Sparks
+  description: Would require the Railroad Commission to accept self-insurance and parent-company bonding as financial assurance for produced water recycling pits and related facilities.
+  stopped: Never heard in Senate Natural Resources
+- number: SB 2800
+  author: Bryan Hughes
+  description: Would charge 20 cents a barrel on oil and gas waste injected in Texas but produced elsewhere, with the money going to the oil and gas regulation and cleanup fund.
+  stopped: Never heard in Senate Natural Resources
+- number: SB 2810
+  author: Kevin Sparks
+  description: Would let the Texas Energy Fund support dispatchable power plants that run on treated fluid oil and gas waste.
+  stopped: Never heard in Senate Business and Commerce
+- number: SB 3017
+  author: José Menéndez
+  description: Would require Railroad Commission rules on reserve pits and mud circulation pits used for oil and gas waste.
+  stopped: Never heard in Senate Natural Resources
+- number: SJR 48
+  author: César Blanco
+  description: Senate version of HJR 47.
+  stopped: Never heard in Senate Finance
+became_law_2025:
+- number: HB 49
+  text: treatment and beneficial use of fluid oil and gas waste, including a limit on liability for that treatment or use. Effective Sept. 1, 2025.
+- number: SB 1145
+  text: TCEQ authority to permit land application of water produced from mining and oil and gas extraction. Effective Sept. 1, 2025.
+- number: HB 4426
+  text: Railroad Commission permits for commercial surface disposal facilities. Effective Sept. 1, 2025.
+- number: SB 2122
+  text: application fees for permits to dispose of oil and gas waste. Effective Sept. 1, 2025.
+- number: SB 1806
+  text: criminal offenses for unlawful handling and disposal of petroleum products, oilfield equipment and oil and gas waste. Effective Sept. 1, 2025.
+- number: SB 1759
+  text: Railroad Commission declaration of an oil or gas emergency, and liability for those who help. Effective Sept. 1, 2025.
+- number: SB 1146
+  text: plugging or replugging of certain inactive wells. Effective Sept. 1, 2025.
+- number: SB 1150
+  text: plugging of and reporting on inactive wells, with an administrative penalty.
+- number: HB 2663
+  text: the affirmation an operator makes when asking for more time to plug an inactive well. Effective immediately.
+- number: HB 3619
+  text: rights and liabilities of the surface owner where the Railroad Commission plugs a well. Effective Sept. 1, 2025.
+- number: SB 1762
+  text: Railroad Commission authority to designate the operator of an orphaned well. Effective immediately.
