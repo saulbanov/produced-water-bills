@@ -60,7 +60,7 @@ def build_markdown(view, cur):
     if cur.get("transcripts"):
         L += ["", "## Hearing transcripts", "", cur["transcripts_intro"], ""]
         for x in cur["transcripts"]:
-            L.append("- [%s](transcripts/%s.html): %s. [PDF](transcripts/%s.pdf)" % (x["label"], x["slug"], x["topic"], x["slug"]))
+            L.append("- **[%s](transcripts/%s.html)** ([PDF](transcripts/%s.pdf))<br>\n  %s" % (x["label"], x["slug"], x["slug"], x["summary"]))
     return "\n".join(L) + "\n"
 
 

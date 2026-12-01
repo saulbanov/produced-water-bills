@@ -176,16 +176,16 @@ transcripts_intro: Machine transcripts of this fall's Senate and House interim h
 transcripts:
 - slug: 2026-08-11_senate-natural-resources
   label: Senate Natural Resources, Aug. 11, 2026
-  topic: produced water (HB 49 and SB 1145) and wildfire
+  summary: Railroad Commission, TCEQ and General Land Office leaders, the produced water industry and the Texas Produced Water Consortium on carrying out HB 49 and SB 1145; the second half covers wildfire.
 - slug: 2026-09-02_senate-water-agriculture
   label: Senate Water, Agriculture and Rural Affairs, Sept. 2, 2026
-  topic: managing the Pecos River Basin, including produced-water discharge
+  summary: TCEQ says it is reviewing six applications to discharge treated produced water, five into the Pecos watershed, up to 44 million gallons a day; Red Bluff, the Pecos compact commissioner and landowners testify on the river's decline.
 - slug: 2026-09-14_house-energy-resources
   label: House Energy Resources, Sept. 14, 2026
-  topic: carbon storage, produced water and earthquakes
+  summary: TCEQ, the Railroad Commission, the Produced Water Consortium, treatment companies, the Bureau of Economic Geology and EDF on produced water, between charges on carbon storage and on earthquakes tied to injection wells.
 - slug: 2026-09-15_house-energy-resources-day-2
   label: House Energy Resources, Sept. 15, 2026
-  topic: Railroad Commission oversight and orphaned wells
+  summary: Chairman Drew Darby opens on the Railroad Commission's April 18 vote ending a 21-year guarantee that registered speakers would be heard at its open meetings; also orphaned wells and P-13 water wells.
 - slug: 2026-09-21_senate-natural-resources
   label: Senate Natural Resources, Sept. 21, 2026
-  topic: oilfield theft and decommissioning of wind and solar
+  summary: Oilfield theft under SB 494, SB 1806 and HB 48, from DPS, county officials and a district attorney; then financial assurance and disposal for retired wind and solar equipment.
