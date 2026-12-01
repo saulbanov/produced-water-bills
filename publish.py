@@ -37,7 +37,15 @@ def main():
     else:
         git("checkout", "-q", "--orphan", "gh-pages")
         git("rm", "-rf", "-q", ".", check=False)
-    if content(os.path.join(SITE, "index.html")) == content(os.path.join(CLONE, "index.html")):
+    page_same = content(os.path.join(SITE, "index.html")) == content(os.path.join(CLONE, "index.html"))
+    # Transcripts are fixed files; copy them and let git say whether any changed.
+    src_t = os.path.join(SITE, "transcripts")
+    if os.path.isdir(src_t):
+        os.makedirs(os.path.join(CLONE, "transcripts"), exist_ok=True)
+        for f in os.listdir(src_t):
+            shutil.copy2(os.path.join(src_t, f), os.path.join(CLONE, "transcripts", f))
+    transcripts_same = not git("status", "--porcelain", "--", "transcripts").stdout.strip()
+    if page_same and transcripts_same:
         print("publish: page unchanged; nothing pushed")
         return 0
     for f in FILES:

@@ -57,6 +57,10 @@ def build_markdown(view, cur):
     L += ["", "## 2025 session, became law", ""]
     for b in cur["became_law_2025"]:
         L.append("- %s: %s" % (link(b["number"], "89R"), b["text"]))
+    if cur.get("transcripts"):
+        L += ["", "## Hearing transcripts", "", cur["transcripts_intro"], ""]
+        for x in cur["transcripts"]:
+            L.append("- [%s](transcripts/%s.html): %s. [PDF](transcripts/%s.pdf)" % (x["label"], x["slug"], x["topic"], x["slug"]))
     return "\n".join(L) + "\n"
 
 
@@ -94,6 +98,16 @@ def main():
         doc = stamp(doc, view)
         open(os.path.join(SITE, "index.html"), "w").write(doc)
         open(os.path.join(SITE, ".nojekyll"), "w").write("")
+        # Hearing transcripts: fixed files in the repo, copied beside the page.
+        tdir = os.path.join(SITE, "transcripts")
+        os.makedirs(tdir, exist_ok=True)
+        for x in cur.get("transcripts", []):
+            for ext in ("html", "pdf"):
+                src_t = os.path.join(ROOT, "transcripts", "%s.%s" % (x["slug"], ext))
+                if not os.path.exists(src_t):
+                    print("render: missing transcript %s" % src_t, file=sys.stderr)
+                    return 1
+                shutil.copy2(src_t, tdir)
         # PDF from a scratch copy with the print fixes; the download link is dropped there.
         pdoc = doc.replace("</head>", "<style>\n" + open(os.path.join(ROOT, "print.css")).read() + "</style>\n</head>", 1)
         pdoc = re.sub(r'<p class="fh-pdf">.*?</p>\s*', "", pdoc, count=1, flags=re.S)

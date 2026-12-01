@@ -172,3 +172,20 @@ became_law_2025:
   text: rights and liabilities of the surface owner where the Railroad Commission plugs a well. Effective Sept. 1, 2025.
 - number: SB 1762
   text: Railroad Commission authority to designate the operator of an orphaned well. Effective immediately.
+transcripts_intro: Machine transcripts of this fall's Senate and House interim hearings on produced water and other oil and gas issues. Each links to its official video.
+transcripts:
+- slug: 2026-08-11_senate-natural-resources
+  label: Senate Natural Resources, Aug. 11, 2026
+  topic: produced water (HB 49 and SB 1145) and wildfire
+- slug: 2026-09-02_senate-water-agriculture
+  label: Senate Water, Agriculture and Rural Affairs, Sept. 2, 2026
+  topic: managing the Pecos River Basin, including produced-water discharge
+- slug: 2026-09-14_house-energy-resources
+  label: House Energy Resources, Sept. 14, 2026
+  topic: carbon storage, produced water and earthquakes
+- slug: 2026-09-15_house-energy-resources-day-2
+  label: House Energy Resources, Sept. 15, 2026
+  topic: Railroad Commission oversight and orphaned wells
+- slug: 2026-09-21_senate-natural-resources
+  label: Senate Natural Resources, Sept. 21, 2026
+  topic: oilfield theft and decommissioning of wind and solar

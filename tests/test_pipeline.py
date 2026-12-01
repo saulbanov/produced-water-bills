@@ -33,6 +33,15 @@ class T(unittest.TestCase):
         self.assertNotIn('class="toc"', self.html)
         self.assertTrue(os.path.getsize(os.path.join(self.tmp, "site", "produced-water-bills.pdf")) > 10000)
 
+    def test_transcripts_section_and_files(self):
+        self.assertIn("Hearing transcripts", self.html)
+        for slug in ("2026-08-11_senate-natural-resources", "2026-09-02_senate-water-agriculture",
+                     "2026-09-14_house-energy-resources", "2026-09-15_house-energy-resources-day-2",
+                     "2026-09-21_senate-natural-resources"):
+            for ext in ("html", "pdf"):
+                self.assertIn('href="transcripts/%s.%s"' % (slug, ext), self.html)
+                self.assertTrue(os.path.exists(os.path.join(self.tmp, "site", "transcripts", "%s.%s" % (slug, ext))))
+
 
 if __name__ == "__main__":
     unittest.main()
