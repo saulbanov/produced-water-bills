@@ -1,0 +1,21 @@
+# The package for Commission Shift's waste-pit and disclosure work (Saul, 2026-12-03: "send just the produced water
+# bills / disclosure and pits package" to Julie Range and Virginia Palacios). The produced-water and oil and gas
+# waste section, which already carries the pit bills (HB 262; 2025's HB 4572, SB 3017, HB 4891, HB 5003, HB 5123,
+# SB 2449 and HB 4426), comes from the daily view and curated.yaml. Seller disclosure was found 2026-12-03 by a
+# caption search and a full-text sweep of 2025 and 2027 bills for "seller's disclosure" and Property Code 5.008
+# alongside oil and gas terms.
+title: Texas bills on produced water, oil and gas waste, and seller disclosure
+opening: Bills prefiled for the 2027 session, and the 2025 bills on each subject.
+sections:
+- heading: Seller disclosure
+  bills_2027:
+  - number: HB 336
+    author: Jessica González
+    description: Requires a seller of a home, or of land meant for homes, to give written notice if oil and gas equipment sits on the property or the next parcel, or if the property is under an active oil, gas or mineral lease. A buyer who gets no notice may cancel within 30 days. The notice does not mention plugged wells or pits.
+  refiles: []
+  not_law_2025:
+  - number: SB 2266
+    author: David Cook
+    description: Would have required a seller of property within five miles of a state or federal Superfund site to tell the buyer the site's name and location.
+    stopped: Never heard in Senate Business and Commerce
+  became_law_2025: []
