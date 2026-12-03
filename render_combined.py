@@ -2,7 +2,8 @@
 """The combined list: produced water and oil and gas waste (read from the daily view and curated.yaml, so it matches the
 produced-water page), plus PFAS and air pollution from fossil fuels (data/combined.yaml). Same layout as render.py.
 
-Output: $PWB_DATA/combined/index.html and combined-bills.pdf. Usage: python3 render_combined.py
+Output: $PWB_DATA/<name>/index.html and <name>-bills.pdf.
+Usage: python3 render_combined.py [data/<name>.yaml]   (default data/combined.yaml)
 """
 import datetime, json, os, re, subprocess, sys, tempfile
 
@@ -10,7 +11,10 @@ import yaml
 
 import render as R
 
-OUT = os.path.join(R.DATA, "combined")
+CONFIG = sys.argv[1] if len(sys.argv) > 1 else os.path.join(R.ROOT, "data", "combined.yaml")
+NAME = os.path.splitext(os.path.basename(CONFIG))[0]
+OUT = os.path.join(R.DATA, NAME)
+PDF = NAME + "-bills.pdf"
 
 
 def table_2027(L, bills):
@@ -57,23 +61,23 @@ def build_markdown(view, cur, com):
 def main():
     view = json.load(open(R.VIEW))
     cur = yaml.safe_load(open(os.path.join(R.ROOT, "data", "curated.yaml")))
-    com = yaml.safe_load(open(os.path.join(R.ROOT, "data", "combined.yaml")))
+    com = yaml.safe_load(open(CONFIG))
     os.makedirs(OUT, exist_ok=True)
     md = build_markdown(view, cur, com)
-    open(os.path.join(OUT, "combined-bills.md"), "w").write(md)
+    open(os.path.join(OUT, NAME + "-bills.md"), "w").write(md)
     with tempfile.TemporaryDirectory() as tmp:
-        src = os.path.join(tmp, "combined-bills.md")
+        src = os.path.join(tmp, NAME + "-bills.md")
         open(src, "w").write(md)
         out = os.path.join(tmp, "web.html")
         subprocess.run([R.PY, "build.py", "factsheet", src, out, "--web"], cwd=R.BUILDER, check=True, stdout=subprocess.DEVNULL)
         doc = open(out).read()
-        doc, n = re.subn(r'<div class="toc">.*?</div>\s*', '<p class="fh-pdf"><a href="combined-bills.pdf">Download as PDF</a></p>\n', doc, count=1, flags=re.S)
+        doc, n = re.subn(r'<div class="toc">.*?</div>\s*', '<p class="fh-pdf"><a href="%s">Download as PDF</a></p>\n' % PDF, doc, count=1, flags=re.S)
         if n != 1:
             print("render_combined: builder contents box not found; layout changed?", file=sys.stderr)
             return 1
         doc = doc.replace("</head>", "<style>td:first-child { white-space: nowrap; }</style>\n</head>", 1)
-        msg = "built %s from %s and data/combined.yaml (tracker as_of %s) by produced-water-bills/render_combined.py" % (
-            datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), os.path.basename(R.VIEW), view["as_of"])
+        msg = "built %s from %s and %s (tracker as_of %s) by produced-water-bills/render_combined.py" % (
+            datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), os.path.basename(R.VIEW), os.path.basename(CONFIG), view["as_of"])
         doc = doc.replace("</head>", '<meta name="fh-provenance" content="%s">\n</head>' % msg, 1)
         open(os.path.join(OUT, "index.html"), "w").write(doc)
         # Each topic after the first starts a new page, so a heading never sits alone at the foot of one.
@@ -83,7 +87,7 @@ def main():
         pdoc = re.sub(r'<p class="fh-pdf">.*?</p>\s*', "", pdoc, count=1, flags=re.S)
         scratch = os.path.join(tmp, "print.html")
         open(scratch, "w").write(pdoc)
-        subprocess.run([R.CHROME, "--headless=new", "--no-pdf-header-footer", "--print-to-pdf=" + os.path.join(OUT, "combined-bills.pdf"),
+        subprocess.run([R.CHROME, "--headless=new", "--no-pdf-header-footer", "--print-to-pdf=" + os.path.join(OUT, PDF),
                         "file://" + scratch], check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, timeout=120)
     print("render_combined: -> %s" % OUT)
     return 0
