@@ -25,3 +25,7 @@ After editing, commit and push to `main`, then update the pin: `cd ~/Documents/r
 ## Tests
 
 `cd <repo> && python3 -m unittest discover -s tests` checks that selection returns the eight bills in the approved PDF and that the page carries every approved bill link.
+
+## The combined list
+
+`render_combined.py` builds a second document in the same layout: produced water and oil and gas waste (read from the daily view and `curated.yaml`, so it matches the page), PFAS, and air pollution from fossil fuels (`data/combined.yaml`, selected 2026-12-03 from the tracker's captions, subjects and stored full text). It writes `$PWB_DATA/combined/index.html`, `combined-bills.pdf` and the markdown. It is run by hand, is not part of the daily job, and is not published.
