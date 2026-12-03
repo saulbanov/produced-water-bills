@@ -1,0 +1,213 @@
+# Curated text for the combined list (Saul, 2026-12-03: "update the list of produced water and waste bills I sent the
+# produced water group and put in a list with PFAS bills, use the same format in pw report"; air pollution from
+# fossil fuels added in the same request). The produced-water section is read from the daily view and curated.yaml,
+# so it never drifts from the page the group has. These two sections were selected on 2026-12-03 from the tracker's
+# data (run of Dec. 3, 05:13): bill captions and subjects, plus the full text of 112,144 stored bill texts, analyses
+# and fiscal notes. Outcomes come from the tracker's action histories.
+title: Texas bills on produced water, oil and gas waste, PFAS and air pollution from fossil fuels
+opening: Bills prefiled for the 2027 session, and the 2025 bills on each subject.
+sections:
+- heading: PFAS
+  none_2027: 'No bill prefiled for 2027 mentions PFAS or perfluoroalkyl and polyfluoroalkyl substances.'
+  bills_2027: []
+  refiles: []
+  not_law_2025:
+  - number: HB 1674
+    author: Helen Kerwin
+    description: Would cap PFAS concentrations in sewage-sludge fertilizer, require makers to test each batch and post the results, and make selling or applying over-limit material a crime.
+    stopped: Heard in House Environmental Regulation; left pending
+  - number: SB 886
+    author: Kevin Sparks
+    description: Senate companion to HB 1674.
+    stopped: Never heard in Senate Water, Agriculture and Rural Affairs
+  - number: HB 1730
+    author: Penny Morales Shaw
+    description: Would order a University of Houston study, with the Railroad Commission, TCEQ and the state health department, of PFAS health effects in food, drinking water sources, and equipment used by firefighters and chemical workers.
+    stopped: Reported from House Environmental Regulation; never passed the House
+  - number: SB 768
+    author: José Menéndez
+    description: Senate companion to HB 1730.
+    stopped: Never heard in Senate Water, Agriculture and Rural Affairs
+  - number: SB 1898
+    author: Nathan Johnson
+    description: Would ban discharging or using PFAS firefighting foam for testing or training.
+    stopped: Passed the Senate; reported from House Environmental Regulation; never passed the House
+  - number: HB 1145
+    author: Penny Morales Shaw
+    description: Would order a study of PFAS use in hydraulic fracturing. Refiles HB 4577 from 2023.
+    stopped: Never heard in House Energy Resources
+  - number: HB 3738
+    author: Joanne Shofner
+    description: Would require the Department of Agriculture to test food served in school lunches for PFAS every year.
+    stopped: Never heard in House Public Education
+  - number: HB 290
+    session: '892'
+    author: Helen Kerwin
+    description: HB 1674's limits, applied only in Johnson County. Filed in the second 2025 special session.
+    stopped: Never referred to a committee
+  became_law_2025: []
+- heading: Air pollution from fossil fuels
+  bills_2027:
+  - number: HB 448
+    author: Suleman Lalani
+    description: Requires TCEQ to put monitors for ozone, fine particles and sulfur dioxide near each coal-fired power plant in counties next to Harris County, with the readings posted online in real time.
+  - number: HB 683
+    author: Erin Gámez
+    description: Requires motor vehicle emissions inspections in certain border counties.
+  - number: HB 797
+    author: Ron Reynolds
+    description: Requires TCEQ to set maximum ground-level concentrations of hydrogen sulfide and review them every five years.
+  - number: HB 1144
+    author: Brooks Landgraf
+    description: Reorganizes the Texas Emissions Reduction Plan's grants for cutting vehicle and engine emissions, adding one program and repealing several, including the hydrogen grant program.
+  - number: SB 377
+    author: Borris Miles
+    description: Requires TCEQ to weigh the combined effect on health and property of emissions from a facility and every other facility within three miles when it issues or renews an air permit.
+  - number: SB 383
+    author: Borris Miles
+    description: For a major new or expanded source in an area that fails federal air standards, requires TCEQ to study other sites, sizes and controls and find that the benefits significantly outweigh the costs.
+  - number: SB 398
+    author: Judith Zaffirini
+    description: Orders a state health department study of the health risks of hydrogen sulfide, due Dec. 1, 2028.
+  refiles:
+  - HB 448 refiles HB 826 (Suleman Lalani, 2025).
+  - HB 683 refiles HB 2165 (Erin Gámez, 2025).
+  - HB 797 refiles HB 1341 (Ron Reynolds, 2025), its Senate companion SB 2350 (Carol Alvarado, 2025), and HB 302 from the second 2025 special session.
+  - SB 377 refiles SB 273 (Borris Miles, 2025) and HB 3926 (Ron Reynolds, 2025). Miles has filed it every session since 2021.
+  - SB 383 repeats the alternative-site analysis in SB 429 (Borris Miles, 2025).
+  - SB 398 follows SB 2496 (Judith Zaffirini, 2025), which asked TCEQ and the health department to study hydrogen sulfide together.
+  - Brooks Landgraf carried HB 3868 on the same emissions grant program in 2025.
+  not_law_2025:
+  - number: HB 459
+    author: Jon Rosenthal
+    description: Would require the Railroad Commission to set a policy to end routine flaring of gas by the end of 2031.
+    stopped: Never heard in House Energy Resources
+  - number: HB 241
+    session: '891'
+    author: Vikki Goodwin
+    description: HB 459's flaring policy, refiled in the first 2025 special session.
+    stopped: Never referred to a committee
+  - number: HB 1190
+    author: Gina Hinojosa
+    description: Would require the University of Texas System to set a goal of ending routine methane flaring on university lands by 2027, with flaring reduction plans in its leases.
+    stopped: Never heard in House Energy Resources
+  - number: SB 1157
+    author: Sarah Eckhardt
+    description: Would limit flaring and venting of methane on university lands.
+    stopped: Never heard in Senate Natural Resources
+  - number: HB 3263
+    author: Chris Turner
+    description: Would fund a methane emissions monitoring program from the Texas Emissions Reduction Plan, tied to federal methane rules.
+    stopped: Never heard in House Environmental Regulation
+  - number: HB 2252
+    author: Vikki Goodwin
+    description: Would bar TCEQ from adopting or amending standard air permits for oil and gas facilities unless monitoring data show the limits are needed.
+    stopped: Never heard in House Environmental Regulation
+  - number: HB 4815
+    author: Stan Gerdes
+    description: Would shield oil and gas facility operators from liability for unauthorized emissions caused by someone else's crime.
+    stopped: Never heard in House Environmental Regulation
+  - number: HB 1341
+    author: Ron Reynolds
+    description: Would require TCEQ to set maximum ground-level concentrations of hydrogen sulfide.
+    stopped: Heard in House Environmental Regulation; left pending
+  - number: SB 2350
+    author: Carol Alvarado
+    description: Senate companion to HB 1341.
+    stopped: Never heard in Senate Natural Resources
+  - number: HB 302
+    session: '892'
+    author: Ron Reynolds
+    description: HB 1341, refiled in the second 2025 special session.
+    stopped: Never referred to a committee
+  - number: SB 2496
+    author: Judith Zaffirini
+    description: Would order TCEQ and the state health department to study the health risks of hydrogen sulfide.
+    stopped: Never heard in Senate Natural Resources
+  - number: HB 2824
+    author: Ana Hernandez
+    description: Would require TCEQ to review its benzene rules every five years and regulate facilities that store and distribute benzene and other volatile organic compounds, with a criminal offense.
+    stopped: Never heard in House Environmental Regulation
+  - number: SB 1179
+    author: Carol Alvarado
+    description: Senate companion to HB 2824.
+    stopped: Never heard in Senate Natural Resources
+  - number: HB 3768
+    author: Ana Hernandez
+    description: Would require TCEQ to hold a public hearing in any area exceeding or likely to exceed an air standard for benzene.
+    stopped: Never heard in House Environmental Regulation
+  - number: HB 3872
+    author: Ana Hernandez
+    description: Would require TCEQ to reevaluate the state benzene air standard when an area exceeds or is likely to exceed it.
+    stopped: Never heard in House Environmental Regulation
+  - number: HB 826
+    author: Suleman Lalani
+    description: Would require air monitors near coal-fired power plants in counties next to Harris County.
+    stopped: Never heard in House Environmental Regulation
+  - number: HB 4482
+    author: Armando Walle
+    description: Would give local air pollution programs notice of, and a say in, corrective action plans after excessive emissions events.
+    stopped: Never heard in House Environmental Regulation
+  - number: SB 1264
+    author: Carol Alvarado
+    description: Senate companion to HB 4482.
+    stopped: Never heard in Senate Natural Resources
+  - number: HB 853
+    author: Ron Reynolds
+    description: Would change how TCEQ issues air permits for certain facilities in areas that fail federal air standards.
+    stopped: Never heard in House Environmental Regulation
+  - number: SB 429
+    author: Borris Miles
+    description: Would require an analysis of other sites, sizes and controls before TCEQ permits certain facilities in areas that fail federal air standards.
+    stopped: Never heard in Senate Natural Resources
+  - number: HB 3926
+    author: Ron Reynolds
+    description: Would require TCEQ to weigh the cumulative effects of nearby facilities' emissions in air permitting.
+    stopped: Never heard in House Environmental Regulation
+  - number: SB 273
+    author: Borris Miles
+    description: Senate version of HB 3926.
+    stopped: Never heard in Senate Natural Resources
+  - number: HB 3933
+    author: Andy Hopper
+    description: Would bar enforcement of certain federal emissions rules during a governor's disaster declaration for extreme weather.
+    stopped: Never heard in House State Affairs
+  - number: HB 2165
+    author: Erin Gámez
+    description: Would require motor vehicle emissions inspections in certain border counties.
+    stopped: Never heard in House Environmental Regulation
+  - number: HB 5359
+    author: John Lujan
+    description: Would let TCEQ raise the mileage under which newer vehicles skip the emissions test on resale.
+    stopped: Never heard in House Environmental Regulation
+  - number: SB 1799
+    author: Mayes Middleton
+    description: Would cut the vehicle emissions inspection program to the minimum the federal Clean Air Act requires.
+    stopped: Never heard in Senate Natural Resources
+  - number: HB 2179
+    author: Joanne Shofner
+    description: Would add Nacogdoches, Newton, Panola and other counties to those eligible for Texas Emissions Reduction Plan grants.
+    stopped: Never heard in House Environmental Regulation
+  - number: HB 3079
+    author: J.M. Lozano
+    description: Would create a Texas Emissions Reduction Plan program to cut emissions from certain marine vessels.
+    stopped: Never heard in House Environmental Regulation
+  - number: HB 3868
+    author: Brooks Landgraf
+    description: Would revise the programs funded under the Texas Emissions Reduction Plan.
+    stopped: Reported from House Environmental Regulation; never passed the House
+  - number: HB 4519
+    author: Claudia Ordaz
+    description: Would revise the programs funded under the Texas Emissions Reduction Plan.
+    stopped: Heard in House Environmental Regulation; left pending
+  - number: SB 727
+    author: Nathan Johnson
+    description: Would create a Texas Emissions Reduction Plan incentive to replace small non-road engines.
+    stopped: Never heard in Senate Natural Resources
+  became_law_2025:
+  - number: SB 2321
+    text: lets TCEQ waive enforcement of emission limits for power plants and backup generators during a grid emergency the grid operator declares. Effective Sept. 1, 2025.
+  - number: HB 2440
+    text: bars state agencies and the state air quality plan from restricting the sale or use of a motor vehicle based on its fuel or power source. Effective Sept. 1, 2025.
+  - number: HB 5033
+    text: relieves TCEQ and DPS of running vehicle emissions inspections, but only if Congress or a constitutional amendment first removes the federal requirement.
